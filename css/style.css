@@ -5,6 +5,7 @@ body {
     line-height: 1.6;
     margin: 60px;
     padding: 0;
+    background-color: rgba(245, 245, 220, 0.934);
 }
 
 h1{
@@ -15,6 +16,7 @@ h1{
 }
 h2 {
     color: #772f08;
+    background-color: #d6940f;
 }
 
 ul {
@@ -27,6 +29,8 @@ li {
     margin: 5px 0;
     padding: 10px;
     border-left: 5px solid #e68225;
+    border-bottom: 5px solid #efda50;
+    border-style: dotted;
 }
 
 p {
