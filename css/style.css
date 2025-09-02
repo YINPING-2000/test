@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 60px;
+    padding: 0;
+}
+
+h1{
+    color:#772f08;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: #efda50;
+}
+h2 {
+    color: #772f08;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #31c024;
+    margin: 5px 0;
+    padding: 10px;
+    border-left: 5px solid #e68225;
+}
+
+p {
+    margin: 15px 0;
+}
